@@ -1,1 +1,1 @@
-[再小的企业，也有自己的平台](https://github.com/jlfex/hermes)
+[再小的品牌，也有自己的交易平台](https://github.com/jlfex/hermes)
