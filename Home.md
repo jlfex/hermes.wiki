@@ -2,8 +2,8 @@
 [再小的品牌，也有自己的交易平台](https://github.com/jlfex/hermes)
 
 ##系统要求
-Java6+
-Maven3+(如果要自己编译的话)
+- Java6+
+- Maven3+(如果要自己编译的话)
 ### CPU
 
 - 单核可以支撑100以内用户,但相应速度可能会慢
