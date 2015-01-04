@@ -1,3 +1,4 @@
+[![Build Status](https://travis-ci.org/jlfex/hermes.svg)](https://travis-ci.org/jlfex/hermes)
 ## 项目介绍
 [再小的品牌，也有自己的交易平台](https://github.com/jlfex/hermes)
 
