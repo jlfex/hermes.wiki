@@ -27,7 +27,9 @@
 ##下载
 
 ##使用教程
-
+- clone
+- windows下执行quick-start.bat
+- linux下执行chmod +x quick-start.sh&&./quick-start
 ##如何贡献
 * [编码规范](wiki/编码规范)
 * [贡献步骤](wiki/如何贡献)
