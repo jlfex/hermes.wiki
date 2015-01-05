@@ -31,6 +31,7 @@
 - windows下执行quick-start.bat
 - linux下执行chmod +x quick-start.sh&&./quick-start.sh
 
+
 ##如何贡献
-* [编码规范](wiki/编码规范)
-* [贡献步骤](wiki/如何贡献)
+* [编码规范](https://github.com/jlfex/hermes/wiki/编码规范)
+* [贡献步骤](https://github.com/jlfex/hermes/wiki/如何贡献)
