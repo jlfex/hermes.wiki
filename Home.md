@@ -1,6 +1,10 @@
 [![Build Status](https://travis-ci.org/jlfex/hermes.svg)](https://travis-ci.org/jlfex/hermes)
 ## 项目介绍
 [开源p2p软件](https://github.com/jlfex/hermes)
+### Hermes是快速搭建专业的网络投融资平台的工具。
+- 支持企业快速搭建网络投融资平台
+- 完全覆盖发标、审核、投标、放款、还款、转让等投融资业务全流程
+- 支持企业快速导入外部债权
 
 ##系统要求
 - Java6+
